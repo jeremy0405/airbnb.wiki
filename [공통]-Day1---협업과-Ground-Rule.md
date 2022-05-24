@@ -10,3 +10,4 @@ iOS 2명과 BE 2명이 만났다. '숙박 앱' 개발이 시작됐다. 첫날 �
 - readme 작성 : `쿠킴`
 - Issues, PR Templates 관리 : `제리`
 - wiki Templates 관리 : `메이스`
+- 팀 별 요구사항 분석, 마일스톤 작성
