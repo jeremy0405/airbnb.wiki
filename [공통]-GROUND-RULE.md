@@ -13,8 +13,8 @@
 
 ### Git & Github
 
-- 저장소 주인
-    - 제리 ([https://github.com/jeremy0405/airbnb](https://github.com/jeremy0405/airbnb))
+- 저장소 관리
+    - [Owner 제리](https://github.com/jeremy0405/airbnb)
 - 깃허브 프로젝트, PR, Issues 관리
     - 팀별 프로젝트 생성 - `team 별 각자 생성`
     - 마일스톤 - `team 별 각자 생성`
