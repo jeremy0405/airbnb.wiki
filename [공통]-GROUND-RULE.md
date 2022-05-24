@@ -40,9 +40,7 @@
     
 - 커밋양식
     - Angular JS 컨밴션
-        
-        [https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit)
-        
+               
     
     ```html
     <type>(<scope>): <subject>
