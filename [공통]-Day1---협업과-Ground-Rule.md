@@ -4,7 +4,7 @@ iOS 2명과 BE 2명이 만났다. '숙박 앱' 개발이 시작됐다. 첫날 �
 
 공통
 - 첫 날은 역시 아이스 브레이킹
-- [그라운드 룰 정하기](https://github.com/ku-kim/todo-list/wiki/20220404-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [그라운드 룰 정하기](https://github.com/jeremy0405/airbnb/wiki/%5B%EA%B3%B5%ED%86%B5%5D-GROUND-RULE)
 - Github 저장소 관리 : `제리`
 - Issues 라벨 관리 : `데일`
 - readme 작성 : `쿠킴`
