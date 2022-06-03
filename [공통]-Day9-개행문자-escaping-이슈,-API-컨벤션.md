@@ -11,7 +11,7 @@
 
 - /rooms/{id} API 변경사항
 
-- dummy data에서 `\\n` → `\n`## ##  으로 변환
+- dummy data에서 `\\n` → `\n` 으로 변환
   - <img width="289" alt="CleanShot 2022-06-03 at 10 54 48@2x" src="https://user-images.githubusercontent.com/57667738/171771683-f6864eb6-d44d-4cb8-8648-1341db9f399f.png">
 
 
